@@ -101,7 +101,7 @@ export default function Root(
   return (
     <>
       <a
-        href="https://github.com/tameTNT/pegasib.dev/tree/main/heardle_server"
+        href="https://github.com"
         target="_blank"
         class="cursor-pointer absolute top-1 left-1 flex flex-col items-center invert decoration-black"
       >
