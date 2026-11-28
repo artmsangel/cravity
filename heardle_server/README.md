@@ -1,4 +1,4 @@
-# LOONA Heardle
+# CRAVITY Heardle
 
 ## Description
 
@@ -6,12 +6,8 @@ A variation on the original [Heardle game](https://heardlewordle.io/) (itself
 inspired by the word guessing game Wordle) where the player has to guess a song
 within 6 tries. The amount of the song played increases with each guess up to a
 full 30 seconds of the track for the final guess. This variation plays only
-songs from the **K-Pop group [LOONA](https://en.wikipedia.org/wiki/Loona)**
-(including all subunits, solo, and drama OST tracks). A different song is
+songs from the **K-Pop group [CRAVITY]([https://en.wikipedia.org/wiki/Cravity)**. A different song is
 selected each day at midnight UTC.
-
-It now also supports an identical mode but for GFriend songs with separate
-progress for each mode. Both modes are configured from `routes/api/config.json`.
 
 The page is optimised for mobile and desktop devices and includes light and dark
 modes for comfortable use.
@@ -25,7 +21,7 @@ The game is hosted for anyone to play on https://51.pegasib.dev/links/heardle.
 ### Songs
 
 The songs used for the game are extracted from
-[a Spotify playlist](https://open.spotify.com/playlist/05bRCDfqjNVnysz17hocZn)
+[a Spotify playlist](https://open.spotify.com/playlist/2gTBXVmzjXBbRJ115gPt1m?si=5f71ed1f2a8345a8)
 by the script `update_track_info.py` which should be run whenever the original
 playlist is updated. This script uses the Spotify API (via
 [`spotipy`](https://spotipy.readthedocs.io/en/master/)) to fetch information for
@@ -80,7 +76,4 @@ Then follow the following steps:
 
 ## Changelog
 
-- **v3.1.3** – 🐛 Bunch of bug fixes
-- **v3.1.0** – ✨ Add album art to each guess
-- **v3.0.3** - ✨ Add GFriend game option!
-- **v2.0.3** – 🐛 Fix song cycle start date
+N/A
