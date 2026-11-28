@@ -12,7 +12,7 @@ export default function App({ Component }: PageProps) {
 
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://onrender.com" />
-        <meta property="og:title" content="🎧 CRAVITY Heardle 🌌" />
+        <meta property="og:title" content="🎧 CRAVITY Heardle" />
         <meta
           property="og:description"
           content="Guess the CRAVITY song (updated to sonorous era) from as short an audio clip as possible. New song every day."
