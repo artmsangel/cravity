@@ -7,11 +7,11 @@ export default function App({ Component }: PageProps) {
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="icon" type="image/png" href="favicon.ico" />
-        <title>K-pop Heardle</title>
+        <title>CRAVITY Heardle</title>
         <link rel="stylesheet" href="/styles.css" />
 
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://kpop-heardle.pegasib.dev" />
+        <meta property="og:url" content="https://onrender.com" />
         <meta property="og:title" content="🎧 CRAVITY Heardle 🌌" />
         <meta
           property="og:description"
@@ -19,9 +19,9 @@ export default function App({ Component }: PageProps) {
         />
         <meta
           property="og:image"
-          content="https://kpop-heardle.pegasib.dev/preview_poster.png"
+          content="https://onrender.com/preview_poster.webp"
         />
-        {/*<meta name="twitter:card" content="summary_large_image"/>*/}
+        <meta name="twitter:card" content="summary_large_image" />
       </head>
       <body>
         <Component />
