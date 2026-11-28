@@ -6,12 +6,12 @@ export default function App({ Component }: PageProps) {
       <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="icon" type="image/png" href="favicon.ico" />
+        <link rel="icon" href="/favicon.ico?v=2" />
         <title>CRAVITY Heardle</title>
-        <link rel="stylesheet" href="/styles.css" />
+        <link rel="stylesheet" href="/styles.css?v=2" />
 
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://onrender.com" />
+        <meta property="og:url" content="https://cravity-heardle.onrender.com" />
         <meta property="og:title" content="🎧 CRAVITY Heardle" />
         <meta
           property="og:description"
@@ -19,7 +19,7 @@ export default function App({ Component }: PageProps) {
         />
         <meta
           property="og:image"
-          content="https://onrender.com/preview_poster.webp"
+          content="https://cravity-heardle.onrender.com/preview_poster.webp?v=2"
         />
         <meta name="twitter:card" content="summary_large_image" />
       </head>
