@@ -10,7 +10,7 @@ function loadSongData(artist: string): Array<Song> {
   const decoder = new TextDecoder("utf-8");
 
   const dataPath = pathTools.resolve(
-    os.homedir(),
+    Deno.cwd(),
     `heardle_${artist}_track_info.json`,
   );
   try {
