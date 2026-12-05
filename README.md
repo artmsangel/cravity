@@ -1,4 +1,4 @@
-# Source code for pegasib.dev
+# Forked from pegasib.dev
 
 This repository contains the source code for the websites 
 [51.pegasib.dev](https://51.pegasib.dev) 
